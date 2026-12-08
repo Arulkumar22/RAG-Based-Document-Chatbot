@@ -1,3 +1,4 @@
+
 # RAG-Based Document Chatbot
 
 A document question-answering application built with
@@ -29,7 +30,7 @@ grounded answers with source citations.
 ## Technology Stack
 
   Component         Technology
-  ----------------- ------------------------------------
+ 
   Backend           Python, FastAPI
   Frontend          HTML, CSS, JavaScript
   RAG framework     LangChain
@@ -223,6 +224,10 @@ This project demonstrates practical understanding of:
 
 GitHub: https://github.com/YOUR_USERNAME
 
-------------------------------------------------------------------------
+
 
 If you find this project useful, feel free to star the repository.
+
+# RAG-Based-Document-Chatbot
+A local Retrieval-Augmented Generation (RAG) chatbot that allows users to upload documents and ask questions using ChromaDB, LangChain, and Ollama.
+
