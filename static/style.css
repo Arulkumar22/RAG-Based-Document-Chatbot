@@ -1,0 +1,95 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: #0b1020;
+  color: #eef2ff;
+}
+
+.shell {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 48px 0 80px;
+}
+
+header { margin-bottom: 28px; }
+
+.eyebrow {
+  letter-spacing: .18em;
+  font-size: 12px;
+  opacity: .7;
+}
+
+h1 {
+  margin: 6px 0 10px;
+  font-size: clamp(34px, 6vw, 64px);
+}
+
+header p { color: #b8c1d9; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #27304a;
+  background: #11182b;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.25);
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  margin: 14px 0;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+input, textarea {
+  width: 100%;
+  border: 1px solid #35415f;
+  background: #0c1325;
+  color: white;
+  border-radius: 10px;
+  padding: 12px;
+  outline: none;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #a7f3d0;
+}
+
+.answer-card { margin-top: 20px; }
+
+#answer {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  color: #e5e7eb;
+}
+
+.citation {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #0c1325;
+  color: #cbd5e1;
+}
+
+@media (max-width: 780px) {
+  .grid { grid-template-columns: 1fr; }
+}

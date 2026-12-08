@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Document Q&A - RAG Chatbot</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <p class="eyebrow">LOCAL DOCUMENT RAG</p>
+      <h1>Document Q&A Assistant</h1>
+      <p>Upload your documents and ask questions. Answers are grounded in your files and include citations.</p>
+    </header>
+    <section class="grid">
+      <article class="card">
+        <h2>1. Upload your document</h2>
+        <form id="upload-form">
+          <label>Document<input id="file" type="file" accept=".pdf,.txt,.md" required /></label>
+          <button type="submit">Upload & Index</button>
+        </form>
+        <pre id="upload-result">Waiting for a document...</pre>
+      </article>
+      <article class="card">
+        <h2>2. Ask your documents</h2>
+        <form id="chat-form">
+          <label>Question<textarea id="question" rows="4" placeholder="Ask a question about your uploaded documents..." required></textarea></label>
+          <button type="submit">Ask</button>
+        </form>
+      </article>
+    </section>
+    <section class="card answer-card">
+      <h2>Answer</h2>
+      <div id="answer">No question asked yet.</div>
+      <h3>Sources</h3>
+      <div id="citations"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
